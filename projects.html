@@ -223,6 +223,37 @@
     </div>
 </div>
 
+                    <!-- Project Card – Crypto Analysis Agent -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="project-card" data-aos="fade-up">
+                            <div class="project-cover cover-crypto">
+                                <i class="bi bi-currency-bitcoin"></i>
+                            </div>
+                            <div class="project-content mt-3">
+                                <h5>Crypto Analysis Agent with LangGraph</h5>
+                                <p>Multi-step LLM agent orchestrating tools to collect market data from external APIs and generate a structured analysis.</p>
+                                <div class="tech-tags">
+                                    <span>Python</span><span>LangGraph</span><span>LangChain</span><span>OpenAI API</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card – Q&A Chatbot -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                            <div class="project-cover cover-chat">
+                                <i class="bi bi-chat-dots"></i>
+                            </div>
+                            <div class="project-content mt-3">
+                                <h5>Q&amp;A Chatbot with LangChain</h5>
+                                <p>Question-answering chatbot built with LangChain prompt templates and chains on top of an LLM API.</p>
+                                <div class="tech-tags">
+                                    <span>Python</span><span>LangChain</span><span>OpenAI API</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
             </div>
@@ -270,6 +301,44 @@
             .projects .project-content p {
                 font-size: 14px;
                 color: #555;
+            }
+
+            /* Icon cover for projects without a screenshot */
+            .project-cover {
+                height: 200px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #fff;
+            }
+
+            .project-cover i {
+                font-size: 68px;
+                opacity: 0.95;
+            }
+
+            .cover-crypto {
+                background: linear-gradient(135deg, #0d47a1, #1f8ef1);
+            }
+
+            .cover-chat {
+                background: linear-gradient(135deg, #5b21b6, #9333ea);
+            }
+
+            .tech-tags {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+                margin-top: 12px;
+            }
+
+            .tech-tags span {
+                background: #e7f0ff;
+                color: #0d47a1;
+                font-size: 12px;
+                font-weight: 500;
+                padding: 3px 10px;
+                border-radius: 50px;
             }
 
             .thesis-block {
